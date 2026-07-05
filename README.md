@@ -22,7 +22,7 @@ Setup Instructions
 
 ## Clone the repository:
 
-git clone <https://github.com/Sneha07k/Online-Rental-Service-Platform>
+git clone <https://github.com/Akhil-00001/Online-Room-Rental-Platform>
 
 
 ## Navigate to the project folder:
