@@ -42,44 +42,12 @@ javac -d . *.java
 
 ## Run the application:
 
-java -cp ".;mysql-connector-j-8.0.33.jar" findmyroomie.MainFrame
-
-
-
-## Screenshots
-
-### Login Page
-<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/89d24505-f2ac-4720-bec9-d4debd7e8684" />
-
-
-
-### Room Listings
-<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/27409ebf-cbb5-4550-8255-dc8831f6c19d" />
-
-
-
-### Browse rooms
-<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/76242332-82e3-45c9-8bb4-51f1eb479614" />
-
-
-
-### Application requests
-<img width="1916" height="1079" alt="image" src="https://github.com/user-attachments/assets/59a5ad58-95bd-426b-9139-d9ddc090e54d" />
-
-
-
-### Roommate dashboard
-<img width="958" height="540" alt="image" src="https://github.com/user-attachments/assets/034ac75e-3318-4bc4-aff1-1879d774d654" />
-
+java -cp ".;mysql-connector-j-9.6.0.jar" findmyroomie.MainFrame
 
 
 
 
 ## Future Improvements
 Add authentication and password encryption
-
-Improve UI/UX of Swing interface
-
-Add search and filtering options
 
 Convert to a web-based application
